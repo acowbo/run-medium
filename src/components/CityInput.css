@@ -1,0 +1,61 @@
+.city-input {
+  display: flex;
+  gap: 10px;
+  padding: 30px;
+}
+
+.city-input input {
+  flex: 1;
+  padding: 15px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.city-input input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.city-input input:disabled {
+  background: #f1f5f9;
+  cursor: not-allowed;
+}
+
+.city-input button {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.city-input button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.city-input button:active {
+  transform: translateY(0);
+}
+
+.city-input button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .city-input {
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  .city-input button {
+    width: 100%;
+  }
+}
+

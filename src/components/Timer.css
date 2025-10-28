@@ -1,0 +1,64 @@
+.timer {
+  text-align: center;
+}
+
+.timer-display {
+  margin-bottom: 40px;
+}
+
+.time {
+  font-size: 96px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 20px;
+  font-family: 'Courier New', monospace;
+}
+
+.status {
+  font-size: 24px;
+  color: #64748b;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-secondary {
+  background: #f59e0b;
+  color: white;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.timer-hint {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .time {
+    font-size: 64px;
+  }
+  
+  .timer-controls {
+    flex-direction: column;
+  }
+  
+  .timer-controls button {
+    width: 100%;
+  }
+}
+
