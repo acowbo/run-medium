@@ -3,13 +3,13 @@ import './WeatherCard.css'
 import dayjs from 'dayjs'
 
 function WeatherCard({ weather }) {
-  // 🐛 BUG 1: 没有检查weather是否为null，直接访问属性
-  const city = weather.city
-  const temperature = weather.temperature
-  const description = weather.description
-  const icon = weather.icon
+  // 添加空值检查，设置默认值
+  const city = weather?.city || '未知城市'
+  const temperature = weather?.temperature || 0
+  const description = weather?.description || '未知'
+  const icon = weather?.icon || '❓'
   
-  // 🐛 BUG 2: 使用dayjs但未安装依赖
+  // 获取当前时间
   const currentTime = dayjs().format('HH:mm:ss')
 
   return (
@@ -27,13 +27,13 @@ function WeatherCard({ weather }) {
       <div className="weather-details">
         <div className="detail-item">
           <span className="label">湿度</span>
-          {/* 🐛 BUG 4: weather.humidity可能不存在 */}
-          <span className="value">{weather.humidity}%</span>
+          {/* 添加空值检查，设置默认值 */}
+          <span className="value">{weather?.humidity || 0}%</span>
         </div>
         <div className="detail-item">
           <span className="label">风速</span>
-          {/* 🐛 BUG 5: weather.windSpeed可能不存在 */}
-          <span className="value">{weather.windSpeed} m/s</span>
+          {/* 添加空值检查，设置默认值 */}
+          <span className="value">{weather?.windSpeed || 0} m/s</span>
         </div>
       </div>
     </div>
